@@ -8,12 +8,23 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 
   <style>
-    html, body { height: 100%; margin: 0; }
-    #map { height: 100vh; background: #f0f0f0; }
+<style>
+html, body { height: 100%; margin: 0; }
+#map { height: 100vh; background: #f0f0f0; }
 
-    .invisible-marker {
-      opacity: 0;
-    }
+/* Tooltip stili */
+.leaflet-tooltip {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #222;
+    background-color: rgba(255,255,255,0.95);
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+</style>
   </style>
 </head>
 <body>
