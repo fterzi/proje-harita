@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Proje Haritası</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+  <style>
+    html, body { height: 100%; margin: 0; }
+    #map { height: 100vh; background: #f0f0f0; }
+
+    .invisible-marker {
+      opacity: 0;
+    }
+  </style>
+</head>
+<body>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script>
+  const map = L.map('map', {
+    crs: L.CRS.Simple,
+    minZoom: -2
+  });
+
+  const imageWidth = 3500;
+  const imageHeight = 2281;
+  const bounds = [[0, 0], [imageHeight, imageWidth]];
+
+  L.imageOverlay('harita.jpg', bounds).addTo(map);
+  map.fitBounds(bounds);
+  
+  map.on('click', function(e) {
+  const y = Math.round(e.latlng.lat);
+  const x = Math.round(e.latlng.lng);
+  alert(`y=${y}, x=${x}`);
+});
+
+  const tt = { direction: "top", offset: [0, -10] };
+
+  const invisibleIcon = L.divIcon({
+    className: "invisible-marker",
+    iconSize: [20, 20]
+  });
+
+  // 01
+L.marker([2028, 778], {icon: invisibleIcon}).addTo(map).bindTooltip("01 – Sanatçı Rezidans Alanı", tt);
+
+// 02
+L.marker([1848, 950], {icon: invisibleIcon}).addTo(map).bindTooltip("02 – Sanatçı Atölyeleri ve Satış Birimi", tt);
+
+// 03
+L.marker([1688, 986], {icon: invisibleIcon}).addTo(map).bindTooltip("03 – Ekolojik Turizm ve Ziyaretçi Merkezi", tt);
+
+// 04
+L.marker([1626, 880], {icon: invisibleIcon}).addTo(map).bindTooltip("04 – ST1 – Doğa Temelli Yerleşim Alanı", tt);
+
+// 05
+L.marker([1570, 1000], {icon: invisibleIcon}).addTo(map).bindTooltip("05 – Doğa ve Tohum Müzesi", tt);
+
+// 06
+L.marker([1530, 1106], {icon: invisibleIcon}).addTo(map).bindTooltip("06 – Ekolojik Merkez", tt);
+
+// 07
+L.marker([1664, 1210], {icon: invisibleIcon}).addTo(map).bindTooltip("07 – Yaşam Boyu Öğrenme Merkezi ve Akademisi", tt);
+
+// 08
+L.marker([1616, 1328], {icon: invisibleIcon}).addTo(map).bindTooltip("08 – Okul Kompleksi", tt);
+
+// 09
+L.marker([1536, 1424], {icon: invisibleIcon}).addTo(map).bindTooltip("09 – Ortak Çalışma Mekanı, Ofisler ve Kütüphane", tt);
+
+// 10
+L.marker([1424, 1358], {icon: invisibleIcon}).addTo(map).bindTooltip("10 – Peyzaj & Sanat Deneyim Köprüsü", tt);
+
+// 11
+L.marker([1396, 1212], {icon: invisibleIcon}).addTo(map).bindTooltip("11 – Butik Otel", tt);
+
+// 12
+L.marker([1392, 1552], {icon: invisibleIcon}).addTo(map).bindTooltip("12 – Uzun Yaşam ve Sağlıklı Yaşam Merkezi", tt);
+
+// 13
+L.marker([1268, 1664], {icon: invisibleIcon}).addTo(map).bindTooltip("13 – El Sanatları Satış Birimleri ve Yeme İçme Mekanları", tt);
+
+// 14
+L.marker([1144, 1830], {icon: invisibleIcon}).addTo(map).bindTooltip("14 – Etkinlik, Atölye ve Sergi Salonu", tt);
+
+// 15
+L.marker([1076, 1710], {icon: invisibleIcon}).addTo(map).bindTooltip("15 – Botanik Bahçe", tt);
+
+// 16
+L.marker([1028, 1830], {icon: invisibleIcon}).addTo(map).bindTooltip("16 – Kamusal Alan – Meydan", tt);
+
+// 17
+L.marker([947, 1982], {icon: invisibleIcon}).addTo(map).bindTooltip("17 – Butik Hoteller & Yeme-İçme Mekanları", tt);
+
+// 18
+L.marker([951, 1652], {icon: invisibleIcon}).addTo(map).bindTooltip("18 – ST1 – Doğa Temelli Yerleşim Alanı", tt);
+
+// 19
+L.marker([873, 1851], {icon: invisibleIcon}).addTo(map).bindTooltip("19 – Wellness ve Spa Butik Otel", tt);
+
+// 20
+L.marker([649, 1852], {icon: invisibleIcon}).addTo(map).bindTooltip("20 – ST1 – Doğa Temelli Yerleşim Alanı", tt);
+
+// 21
+L.marker([544, 1986], {icon: invisibleIcon}).addTo(map).bindTooltip("21 – Peyzaj Deneyim Alanı", tt);
+
+// 22
+L.marker([1440, 1800], {icon: invisibleIcon}).addTo(map).bindTooltip("22 – Butik Otel – Yerel Deneyim", tt);
+
+// 23
+L.marker([1348, 1714], {icon: invisibleIcon}).addTo(map).bindTooltip("23 – Gastronomi Merkezi", tt);
+
+// 24
+L.marker([1436, 1646], {icon: invisibleIcon}).addTo(map).bindTooltip("24 – Yönetim ve Topluluk Merkezi", tt);
+
+// 25
+L.marker([1530, 1530], {icon: invisibleIcon}).addTo(map).bindTooltip("25 – Butik Satış Birimleri", tt);
+
+// 26
+L.marker([1594, 1644], {icon: invisibleIcon}).addTo(map).bindTooltip("26 – Pazar Alanı", tt);
+
+// 27
+L.marker([1592, 1750], {icon: invisibleIcon}).addTo(map).bindTooltip("27 – Kamusal Mekan Odaklı Konut Birimleri", tt);
+
+// 28
+L.marker([1624, 1892], {icon: invisibleIcon}).addTo(map).bindTooltip("28 – Mevcut Orman Alanı", tt);
+
+// 29
+L.marker([1438, 1972], {icon: invisibleIcon}).addTo(map).bindTooltip("29 – Glamping ve Ekolojik Konaklama Alanı", tt);
+
+// 30
+L.marker([1268, 1788], {icon: invisibleIcon}).addTo(map).bindTooltip("30 – Mevcut Orman Alanı", tt);
+
+// 31
+L.marker([1266, 1436], {icon: invisibleIcon}).addTo(map).bindTooltip("31 – Orman İçi Dinlenme Alanı", tt);
+
+// 32
+L.marker([942, 1330], {icon: invisibleIcon}).addTo(map).bindTooltip("32 – Peyzaj Deneyim Alanları", tt);
+
+// 33
+L.marker([796, 1404], {icon: invisibleIcon}).addTo(map).bindTooltip("33 – Öneri Orman Alanı – Tematik Yürüyüş Alanı", tt);
+
+// 34
+L.marker([664, 1332], {icon: invisibleIcon}).addTo(map).bindTooltip("34 – Doğa Gözlem Platformu – Dinlenme Alanı", tt);
+
+// 35
+L.marker([812, 2058], {icon: invisibleIcon}).addTo(map).bindTooltip("35 – Açık Alan Festival – Etkinlik Alanı", tt);
+
+// 36
+L.marker([728, 1964], {icon: invisibleIcon}).addTo(map).bindTooltip("36 – Etkinlik Merkezi ve Salonları", tt);
+
+// 37
+L.marker([1100, 1090], {icon: invisibleIcon}).addTo(map).bindTooltip("37 – Ticari Birimler – Ortak Çalışma, Ofis ve Kulüp Alanı", tt);
+
+// 38
+L.marker([1256, 852], {icon: invisibleIcon}).addTo(map).bindTooltip("38 – Ticari Birimler", tt);
+
+// 39
+L.marker([428, 2400], {icon: invisibleIcon}).addTo(map).bindTooltip("39 – Golf Sahası", tt);
+
+// 40
+L.marker([748, 2374], {icon: invisibleIcon}).addTo(map).bindTooltip("40 – Golf Resort Hoteli", tt);
+
+// 41
+L.marker([762, 2550], {icon: invisibleIcon}).addTo(map).bindTooltip("41 – Golf Resort Hotel Konaklama Birimleri", tt);
+
+</script>
+
+</body>
+</html>
